@@ -1,1 +1,10 @@
+# Introduction
+Our project focuses on determining the best neighborhood in Pittsburgh by comparing different aspects of quality of life. Our group chose to focus on trees, crime rates, and housing. We combined our individual research to create a scoring system that would help us compare neighborhoods and determine which one ranked the highest. 
+The Metrics:
+1. Trees
+I looked at the nymber of trees in each neighborhood and compared it to the neighborhood's population. I used trees per 1,000 residents so that larger neighborhoods wouldn't automatically rank higher just because they have more people. I used city managed trees as my dataset.
+2. Crime Rate
+I analyzed reported crime in each neighborhood and calculated crimes per 1,000 residents. This allowed me to compare crimes rates between neighborhoods of different sizes. Neighborhoods with lower crime rates performed better in this category. I used a reported crimes dataset.
 
+
+3. Housing 
