@@ -7,7 +7,7 @@ I looked at the nymber of trees in each neighborhood and compared it to the neig
 2. Crime Rate
 I analyzed reported crime in each neighborhood and calculated crimes per 1,000 residents. This allowed me to compare crimes rates between neighborhoods of different sizes. Neighborhoods with lower crime rates performed better in this category. I used a reported crimes dataset.
 3. Housing 
-I analyzed the population number in the neighborhood comparing it with the number of units. Later comparing the percentage of occupied units and vacant to determine each one has a better percentage of occupied houses based on teh number of total units. I used the housing dataset.
+I analyzed the population number in the neighborhood comparing it with the number of units. Later comparing the percentage of occupied units and vacant to determine each one has a better percentage of occupied houses based on the number of total units, also I analyzed the foreclosures number that says the number of people that lost the homes because they didn't pay it. I used the housing dataset.
 4. The Combined Scoring System
 To combine our metrics, we averged the environmental score and safety score for each neighborhood. Both scores were given equal important in the final calculation. We did environmental score plus safety score divided by two. The housing analysis was also used to provide additional context and support our evaluation of neighborhood quality of life. This allowed us to compare neighborhoods using our combined results and determine which performed best overall.
 
